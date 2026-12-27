@@ -1,0 +1,7 @@
+order_id,product,quantity,unit_price,customer_id
+1001,Laptop,1,999.90,C001
+1002,Mouse,2,29.90,C002
+1003,Keyboard,,79.90,C003
+1004,Monitor,1,249.90,
+1002,Mouse,2,29.90,C002
+1005,Headset,3,49.90,C004
